@@ -10,6 +10,7 @@ import {
   ChevronDown,
   Briefcase,
 } from "lucide-react"
+import Image from "next/image"
 
 const experiences = [
   {
@@ -18,6 +19,7 @@ const experiences = [
     company: "ESQ Mental Health Center.",
     location: "Bandung",
     period: "2024 - Present",
+    image: "/esq.png",
     description: [
       "Designing daily content to meet the company's needs",
       "Creating video documentation of the company's assets",
@@ -37,6 +39,7 @@ const experiences = [
     company: "Klinik Inggit Garnasih",
     location: "Bandung",
     period: "Mei 2023 - April 2024",
+    image: "/klinik.png",
     description: [
       "Creating company profiles, proposals, PowerPoint templates, banners, merchandise, and Instagram feed designs",
       "Documenting specific events organized or attended by the company",
@@ -56,6 +59,7 @@ const experiences = [
     company: "Lintas Warna EO",
     location: "Bandung",
     period: "10 November 2023 - Juni 2024",
+    image: "/lintaswarna.jpg",
     description: [
       "Designing promotional and informational materials to market the company's products",
       "Creating marketing media and exhibition materials such as banners, billboards, business cards, and other advertising tools",
@@ -76,6 +80,7 @@ const experiences = [
     company: "LU'MIERE.",
     location: "Bandung",
     period: "10 Juli 2022 - 25 Agustus 2023",
+    image: "/lumiere.png",
     description: [
       "Designing visual materials to promote and inform about the company's products",
       "Creating 2D motion animations",
@@ -151,9 +156,15 @@ export function ExperienceSection() {
                   >
                     <div className="flex items-start gap-4 min-w-0">
 
-                      {/* Number */}
-                      <div className="hidden sm:flex w-11 h-11 shrink-0 items-center justify-center rounded-lg bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300 font-bold">
-                        0{experience.id}
+                     
+                      <div className="relative w-11 h-11 shrink-0 rounded-lg overflow-hidden bg-gray-100 dark:bg-gray-800">
+                        <Image
+                          src={experience.image}
+                          alt={experience.company}
+                          fill
+                          sizes="44px"
+                          className="object-cover transition-transform duration-300"
+                        />
                       </div>
 
                       <div className="min-w-0">
