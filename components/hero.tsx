@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion"
 import Image from "next/image"
-import { Download, Mail, Github, Linkedin, Twitter } from "lucide-react"
+import { Download, Mail, Linkedin, Twitter, Instagram } from "lucide-react"
 
 export function Hero() {
   const containerVariants = {
@@ -69,7 +69,7 @@ export function Hero() {
           <motion.div variants={itemVariants} className="mb-12">
             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
               <motion.a
-                href="/cv.pdf"
+                href="/rafi-cv.pdf"
                 download
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
@@ -79,7 +79,7 @@ export function Hero() {
                 Download CV
               </motion.a>
               <motion.a
-                href="mailto:Rafi Hamdan Waluya@example.com"
+                href="mailto:rafihwl17@gmail.com"
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
                 className="inline-flex items-center px-6 py-3 border border-gray-300 dark:border-gray-700 rounded-lg font-medium hover:bg-gray-50 dark:hover:bg-gray-900 transition-colors"
@@ -94,8 +94,8 @@ export function Hero() {
           <motion.div variants={itemVariants}>
             <div className="flex justify-center space-x-6">
               {[
-                { icon: Github, href: "https://github.com/Rafi Hamdan Waluyadoe", label: "GitHub" },
-                { icon: Linkedin, href: "https://linkedin.com/in/Rafi Hamdan Waluyadoe", label: "LinkedIn" },
+                { icon: Instagram, href: "https://www.instagram.com/rafyhdn", label: "Instagram" },
+                { icon: Linkedin, href: "https://id.linkedin.com/in/rafi-hamdan-waluya-248984269", label: "LinkedIn" },
                 { icon: Twitter, href: "https://twitter.com/Rafi Hamdan Waluyadoe", label: "Twitter" },
               ].map(({ icon: Icon, href, label }) => (
                 <motion.a

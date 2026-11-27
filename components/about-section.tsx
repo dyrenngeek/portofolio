@@ -2,8 +2,11 @@
 
 import { motion } from "framer-motion"
 import { User, MapPin, Calendar, GraduationCap } from "lucide-react"
+import { useState, useEffect } from "react"
 
 export function AboutSection() {
+  const [age, setAge] = useState(0)
+
   const containerVariants = {
     hidden: { opacity: 0 },
     visible: {
@@ -14,6 +17,29 @@ export function AboutSection() {
       },
     },
   }
+
+  useEffect(() => {
+    const calculateAge = () => {
+      const birthDate = new Date(2004, 5, 17)
+      const today = new Date()
+
+      let years = today.getFullYear() - birthDate.getFullYear()
+
+      const hasBirthdayPassed =
+        today.getMonth() > birthDate.getMonth() ||
+        (today.getMonth() === birthDate.getMonth() &&
+          today.getDate() >= birthDate.getDate())
+
+      if (!hasBirthdayPassed) years--
+
+      setAge(years)
+    }
+
+    calculateAge()
+    const interval = setInterval(calculateAge, 86400000)
+
+    return () => clearInterval(interval)
+  }, [])
 
   const itemVariants = {
     hidden: { opacity: 0, y: 20 },
@@ -57,7 +83,7 @@ export function AboutSection() {
                 </div>
                 <div className="flex items-center space-x-3">
                   <Calendar className="w-5 h-5 text-gray-600 dark:text-gray-400" />
-                  <span className="text-gray-700 dark:text-gray-300">21 years old</span>
+                  <span className="text-gray-700 dark:text-gray-300">{age} years old</span>
                 </div>
                 <div className="flex items-center space-x-3">
                   <GraduationCap className="w-5 h-5 text-gray-600 dark:text-gray-400" />
