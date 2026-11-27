@@ -78,7 +78,7 @@ export function ProjectCard({ project }: ProjectCardProps) {
               className="inline-flex items-center px-3 py-2 text-sm bg-black dark:bg-white text-white dark:text-black rounded-md hover:bg-gray-800 dark:hover:bg-gray-200 transition-colors"
             >
               <ExternalLink size={14} className="mr-1" />
-              Live Demo
+              visit to view
             </Link>
           )}
           {project.githubUrl && (

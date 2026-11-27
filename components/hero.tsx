@@ -41,8 +41,8 @@ export function Hero() {
           <motion.div variants={itemVariants} className="mb-8">
             <div className="relative w-32 h-32 md:w-40 md:h-40 mx-auto mb-6">
               <Image
-                src="/placeholder.svg?height=160&width=160"
-                alt="John Doe"
+                src="/hamdan.png"
+                alt="Rafi Hamdan Waluya"
                 fill
                 className="rounded-full object-cover border-4 border-gray-200 dark:border-gray-800"
                 priority
@@ -79,7 +79,7 @@ export function Hero() {
                 Download CV
               </motion.a>
               <motion.a
-                href="mailto:john@example.com"
+                href="mailto:Rafi Hamdan Waluya@example.com"
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
                 className="inline-flex items-center px-6 py-3 border border-gray-300 dark:border-gray-700 rounded-lg font-medium hover:bg-gray-50 dark:hover:bg-gray-900 transition-colors"
@@ -94,9 +94,9 @@ export function Hero() {
           <motion.div variants={itemVariants}>
             <div className="flex justify-center space-x-6">
               {[
-                { icon: Github, href: "https://github.com/johndoe", label: "GitHub" },
-                { icon: Linkedin, href: "https://linkedin.com/in/johndoe", label: "LinkedIn" },
-                { icon: Twitter, href: "https://twitter.com/johndoe", label: "Twitter" },
+                { icon: Github, href: "https://github.com/Rafi Hamdan Waluyadoe", label: "GitHub" },
+                { icon: Linkedin, href: "https://linkedin.com/in/Rafi Hamdan Waluyadoe", label: "LinkedIn" },
+                { icon: Twitter, href: "https://twitter.com/Rafi Hamdan Waluyadoe", label: "Twitter" },
               ].map(({ icon: Icon, href, label }) => (
                 <motion.a
                   key={label}

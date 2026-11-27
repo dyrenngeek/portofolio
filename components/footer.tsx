@@ -16,7 +16,7 @@ export function Footer() {
         <div className="flex flex-col md:flex-row justify-between items-center">
           <div className="mb-4 md:mb-0">
             <p className="text-sm text-gray-600 dark:text-gray-400 flex items-center">
-              Made with <Heart size={16} className="mx-1 text-red-500" /> by John Doe
+              Made with by Rafi Hamdan Waluya
             </p>
           </div>
           <div className="flex space-x-6">
@@ -38,11 +38,12 @@ export function Footer() {
             >
               Contact
             </Link>
+            
           </div>
         </div>
         <div className="mt-4 pt-4 border-t border-gray-200 dark:border-gray-800">
           <p className="text-xs text-gray-500 dark:text-gray-500 text-center">
-            © {new Date().getFullYear()} John Doe. All rights reserved.
+            © {new Date().getFullYear()} Rafi Hamdan Waluya. All rights reserved.
           </p>
         </div>
       </div>

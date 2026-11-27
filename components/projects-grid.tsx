@@ -6,62 +6,62 @@ import { ProjectCard } from "./project-card"
 const projects = [
   {
     id: 1,
-    title: "Digital Imaging",
+    title: "Digital Imaging",  
     description:
-      "A full-stack e-commerce solution built with Next.js, featuring user authentication, payment integration, and admin dashboard.",
+      "Digital imaging improves brand visuals, boosts marketing impact, and supports professional communication",
     image: "/placeholder.svg?height=300&width=400",
-    technologies: ["Next.js", "TypeScript", "Tailwind CSS", "Prisma", "PostgreSQL"],
-    liveUrl: "https://ecommerce-demo.vercel.app",
-    githubUrl: "https://github.com/johndoe/ecommerce-platform",
+    technologies: ["Adobe Illustator", "Adobe Photoshop",],
+    liveUrl: "https://drive.google.com/drive/folders/1v0GYutdzeUYuAsWM9IHUIs8DA3XNHvgq?usp=drive_link", 
+  
   },
   {
     id: 2,
-    title: "Task Management App",
+    title: "Montion Graphic",
     description:
-      "A collaborative task management application with real-time updates, drag-and-drop functionality, and team collaboration features.",
+      "Motion graphics are powerful marketing tools that combine animation, text, and sound to effectively communicate messages.They help brands explain complex ideas in a simple and engaging way, increase audience attention, and boost brand awareness.",
     image: "/placeholder.svg?height=300&width=400",
-    technologies: ["React", "Node.js", "Socket.io", "MongoDB", "Express"],
-    liveUrl: "https://taskmanager-demo.vercel.app",
-    githubUrl: "https://github.com/johndoe/task-manager",
+    technologies: ["Adobe Illustator", "Adobe Photoshop","Adobe Premiere","After affec"],
+    liveUrl: "https://drive.google.com/drive/folders/1vho8J0GGYI6wxommM2Hae3r__a2uU8yj?usp=drive_link",
+    
   },
   {
     id: 3,
-    title: "Weather Dashboard",
+    title: "videography",
     description:
-      "A beautiful weather dashboard with location-based forecasts, interactive maps, and detailed weather analytics.",
+      "Through engaging visual content, product videos enable businesses to effectively highlight features and benefits, increasing customer understanding and interest",
     image: "/placeholder.svg?height=300&width=400",
-    technologies: ["Vue.js", "Chart.js", "OpenWeather API", "Vuetify"],
-    liveUrl: "https://weather-dashboard-demo.vercel.app",
-    githubUrl: "https://github.com/johndoe/weather-dashboard",
+    technologies: ["Camera", "Adobe Premiere ", "Adobe Photoshop", "Capcut"],
+    liveUrl: "https://drive.google.com/drive/folders/1iaeX3LfMwdrV3iUVrz0D-hsc8g2S-zeM",
+   
   },
   {
     id: 4,
-    title: "Social Media Analytics",
+    title: "Campaign",
     description:
-      "A comprehensive analytics platform for social media management with data visualization and automated reporting.",
+      "Posters are a powerful marketing tool to capture attention, deliver key messages, and promote brand identity effectively.",
     image: "/placeholder.svg?height=300&width=400",
-    technologies: ["React", "D3.js", "Python", "FastAPI", "Redis"],
-    liveUrl: "https://analytics-demo.vercel.app",
-    githubUrl: "https://github.com/johndoe/social-analytics",
+    technologies: ["Adobe Illustator", "Adobe Photoshop"],
+    liveUrl: "https://drive.google.com/drive/folders/1iaeX3LfMwdrV3iUVrz0D-hsc8g2S-zeM?usp=drive_link",
+    
   },
   {
     id: 5,
-    title: "Learning Management System",
+    title: "Sign System",
     description:
       "An educational platform with course management, video streaming, progress tracking, and interactive quizzes.",
     image: "/placeholder.svg?height=300&width=400",
     technologies: ["Next.js", "Supabase", "Stripe", "Mux", "Tailwind CSS"],
     liveUrl: "https://lms-demo.vercel.app",
-    githubUrl: "https://github.com/johndoe/lms-platform",
+    
   },
   {
     id: 6,
-    title: "Portfolio Website",
+    title: "short vidio",
     description: "A modern, responsive portfolio website with dark mode, animations, and optimized performance.",
     image: "/placeholder.svg?height=300&width=400",
-    technologies: ["Next.js", "Framer Motion", "Tailwind CSS", "TypeScript"],
+    technologies: ["Next.js", "Framer Motion", "Tailwind CSS", "TypeScript"],     
     liveUrl: "https://portfolio-demo.vercel.app",
-    githubUrl: "https://github.com/johndoe/portfolio",
+    
   },
 ]
 

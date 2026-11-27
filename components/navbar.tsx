@@ -39,7 +39,7 @@ export function Navbar() {
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
           <Link href="/" className="text-xl font-bold hover:text-gray-600 dark:hover:text-gray-400 transition-colors">
-            John Doe
+           Rafi Hamdan Waluya
           </Link>
 
           {/* Desktop Navigation */}
